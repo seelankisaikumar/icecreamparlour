@@ -1,0 +1,368 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.links{
+  text-decoration: none;
+  color: blue;
+}
+.active{
+  color: rgb(242, 16, 16);
+  font-weight: bold;
+}
+
+/* ------------navbar----------- */
+
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 25px;
+  border-bottom: 1px solid rgb(208, 202, 202);
+}
+.navbar h1, .about h1{
+  color: blue;
+}
+.navbar h1 span, .about h1 span{
+  color: rgb(133, 16, 242);
+  text-decoration: underline;
+}
+
+.navbar ul li{
+  display: inline-block;
+  list-style: none;
+  margin: 2px 30px;
+  padding: 3px ;
+}
+.navbar button{
+  padding: 5px 15px;
+  background-color: rgb(133, 16, 242);
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+.navbar button:hover{
+  background-color: rgb(242, 2, 246);
+  cursor: pointer;
+}
+/* ............footer............ */
+.footer {
+  background: linear-gradient(to right, #5f2c82, #04ecc9);
+  color: rgb(238, 227, 227);
+  padding: 40px 20px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.column {
+  flex: 1;
+  min-width: 200px;
+  margin: 10px;
+}
+.footer-about {
+  flex: 2;
+  min-width: 500px;
+  margin-right: 100px;
+}
+
+.column h3 {
+  margin-bottom: 15px;
+}
+
+.column p {
+  margin: 6px 0;
+  
+}
+
+/* .column p:hover {
+  text-decoration: underline;
+} */
+
+.copyright {
+  text-align: center;
+  margin-top: 20px;
+}
+/* .......hero section......... */
+.hero-container {
+  width: 55%;
+  height: 400px;
+  margin: 50px auto;
+  padding: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 20px;
+  background: linear-gradient(to right, #5f2c82, #49a09d);
+  color: white;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.hero-content {
+  width: 50%;
+}
+
+.hero-content h1 {
+  font-size: 38px;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+  opacity: 0.9;
+}
+
+.hero-button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  background: white;
+  color: #5f2c82;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.hero-button:hover {
+  background: #f1f1f1;
+  transform: scale(1.05);
+}
+
+.hero-image img {
+  width: 450px;
+  height: 350px;
+  border-radius: 15px;
+}
+
+/* -----------category section----------- */ 
+.category-container{
+  margin: 50px auto;
+  width: 80%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+} 
+.category-item {
+  width: 120px;
+  margin: 15px;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+}
+.category-item img {
+  width: 100%;
+  height: 100px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+.category-item h3 {
+  margin-bottom: 10px;
+}
+/* ............foodlist section......... */
+.foodlist-container{
+  margin: 50px auto;
+  width: 80%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.food-item {
+  width: 250px;
+  margin: 15px;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  background: linear-gradient(to right, #822c6e, #a06c49);
+  color: white;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+.food-item img {
+  width: 100%;
+  height: 150px;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+.food-item h2 {
+  margin-bottom: 10px;
+}
+.food-item p {
+  font-size: 14px;
+  line-height: 1.4;
+  margin-bottom: 10px;
+  opacity: 0.9;
+}
+.food-item .price {
+  font-size: 16px;
+  font-weight: bold;
+  color: #66cb61;
+}
+.foodlist-title {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #5f2c82;
+}
+.contact {
+  padding: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  color: white;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+.contact-section {
+  display: flex;
+  justify-content: space-between;
+  width: 80%;
+  align-items: center;
+  margin: auto;
+  gap: 30px;
+}
+.contact-section img {
+  width: 250px;
+  height: 250px;
+  border-radius: 15px;
+}
+.details {
+  width: 50%;
+}
+.details h1 {
+  margin-bottom: 20px;
+}
+.details h2 {
+  margin-bottom: 15px;
+}
+.details p {
+  font-size: 14px;
+  line-height: 1.6;
+  opacity: 0.9 ;
+} 
+.menu-list{
+  display: flex;
+  justify-content: space-around;
+  align-items: center; flex-wrap: wrap;
+}
+.menu-item{
+  width: 600px;
+  margin: 15px;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+.menu-item img {
+  width: 250px;
+  height: 250px;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+.Contact_Information{
+  margin: 50px auto;
+  width: fit-content;
+  padding: 30px 80px; border-radius: 15px; text-align: center; box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+.Myorders{
+  margin: 50px auto;
+  color:rgb(98, 173, 132);
+  text-align: center;
+}
+  span{
+    color: rgb(186, 33, 178);
+    text-decoration: underline;   
+}
+.order-details{
+  display: flex;
+  justify-content: space-around;
+  font-size: 12px;
+  align-items: center;
+  margin-top: 50px;
+  
+}
+.order-details h1{
+  color: rgb(102, 158, 208);
+}
+.login-container{
+  width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+.login-container h2{
+  text-align: center;
+  margin-bottom: 20px;
+  color: blue;
+}
+.login-container form {
+  display: flex;
+  flex-direction: column;
+}
+.login-container label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+.login-container input {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.login-container button {
+  padding: 10px;
+  background-color: rgb(133, 16, 242);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.login-container button:hover {
+  background-color: rgb(242, 2, 246);
+}
+.signup-container{
+  width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+.signup-container h2{
+  text-align: center;
+  margin-bottom: 20px;
+  color: blue;
+}
+.signup-container form {
+  display: flex;
+  flex-direction: column;
+}
+.signup-container label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+.signup-container input {   
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.signup-container button {
+  padding: 10px;
+  background-color: rgb(133, 16, 242);
+  color: blueviolet;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.signup-container button:hover {
+  background-color: rgb(242, 2, 246);
+}
+
